@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario Vagas</title>
+</head>
+<body>
+    <h2>Ficha de Cadastro de Cadidato</h2>
+
+    <img src="images/emprego.jpeg" alt="imagem emprego" width="400">
+
+    <form action="">
+        <h3>1. Dados Pessoais </h3>
+        <label for="">Nome Completo: </label>
+        <input type="text" required>
+        <br><br>
+        <label for="">Email: </label>
+        <input type="email" required>
+        <br><br>
+        <label for="">Telefone: </label>
+        <input type="tel">
+        <br><br>
+        <label for="">Data de Nascimento</label>
+        <input type="date">
+        <br><br>
+        <label for="">CPF</label>
+        <input type="text" placeholder="000.000.000-00">
+        <br><br>
+
+        <h3>2. Endereço </h3>
+
+        <label for="">CEP</label>
+        <input type="number" placeholder="00000-000"> 
+        <br><br>
+        <label for="">Rua</label>
+        <input type="text">
+        <br><br>
+        <label for="">Número</label>
+        <input type="number">
+        <br><br>
+        <label for="">Bairro</label>
+        <input type="number">
+        <br><br>
+        <label for="">Cidade</label>
+        <input type="text">
+        <br><br>
+        <label for="">Estado</label>
+        <input type="text">
+        <br><br>
+         
+
+        <h3>3. Vaga Desejada</h3>
+        <label for=""> Cargo Pretendido: </label>
+        <select name="" id="" required>
+            <option value=""> Selecione uma vaga</option>
+            <option value=""> Auxiliar de Serviços Gerais</option>
+            <option value=""> Construtor Cívil </option>
+            <option value=""> Assistente de Logística e Armazenagem </option>
+            <option value=""> Especialista em Cortes de Carnes</option>
+            <option value=""> Consultor Independente de Crédito Privado</option>
+            </select>
+            
+            <br><br>
+            <label for="">Pretensão Salarial: </label>
+            <input type="number">
+            
+        <h3>4. Escolaridade</h3>
+        <label for="">Selecione sua maior formação escolar: </label>
+        <select name="" id="">
+            <option value="">Selecione a escolaridade</option>
+            <option value="">Sem grau de escolaridade</option>
+            <option value="">Ensino Fundamental Completo</option>
+            <option value="">Ensino Medio Completo</option>
+            <option value="">Ensino Superior Completo</option>
+
+        </select>
+
+       
+       
+       
+        <h3>5. Experiência Profissional</h3>
+        <label for="">Já trabalhou anteriormente?</label>
+        <br>
+        <input type="radio" name="experiencia" value="sim">
+        Sim
+        <br>
+        <input type="radio" name="experiencia" value="não">
+        Não
+
+        <br><br>
+        <label for="">Tempo de experiência: </label>
+        <br>
+        <input type="radio" name="tempo" value="menos de 6 meses">
+        Menos de 6 meses
+        <br>
+        <input type="radio" name="tempo" value="6 meses - 1 ano">
+        6 meses - 1 ano
+        <br>
+         <input type="radio" name="tempo" value="1 ano - 5 anos">
+        1 ano - 5 anos
+        <br>
+         <input type="radio" name="tempo" value="5 ano - 10 anos">
+        5 ano - 10 anos
+        <br>
+        <input type="radio" name="tempo" value="10 ano - 15 anos">
+        10 ano - 15 anos
+        <br>
+        <input type="radio" name="tempo" value="mais de 15 anos">
+        mais de 15 anos
+        <br><br>
+
+        <label for=""> Quantos anos de experiencia?</label>
+        <input type="text" min="0" max="50">
+
+       
+        <h3>6. Disponilidade</h3>
+        <label for=""> Qual período você tem disponibilidade?</label>
+        <input type="checkbox" name="periodo" value="manha">
+        manha
+        <input type="checkbox" name="periodo" value="tarde">
+        tarde
+        <input type="checkbox" name="periodo" value="noite">
+        noite
+        <br><br>
+
+        <label for="">Quando você poderia começar?</label>
+        <input type="date">
+        <br><br>
+
+        <label for="">Qual modalidade de trabalho que você tem disponibilidade</label>
+        <br><br>
+        <input type="checkbox" name="disponibilidade" value="presencialmente">
+        Presencialmente
+        <br><br>
+        <input type="checkbox" name="disponibilidade" value="remotamente">
+        Remotamente
+        <input type="checkbox" name="disponibilidade" value="hibrido">
+        Híbrido
+        <br><br>
+
+        <h3>7. Informações Adicionais</h3>
+
+        <label for=""> Conte um pouco sobre você: </label>
+        <br><br>
+        <textarea rows="5" cols="40" placeholder="Escreva aqui..."></textarea>
+        <br><br>
+
+        <label for="">Envie o seu currículo (formato pdf): </label>
+        <input type="file" accept=".pdf">
+        <br><br>
+
+        <label for="">Envie o link do seu Linkedin ou Portfólio</label>
+        <input type="url" placeholder="https://www.seulink.com">
+        <br><br>
+
+        <button type="submit">Candidatar-se
+        
+
+
+        
+
+
+
+    </form>
+
+
+</body>
+</html>
